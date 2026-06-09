@@ -46,7 +46,7 @@ PulseSense-AI/
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/Sanya-exe/Social-media-sentiments-analysis.git
+git clone https://github.com/Sanya-exe/PulseSense-AI.git
 cd Social-media-sentiments-analysis
 ```
 
